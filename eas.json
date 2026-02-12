@@ -1,7 +1,8 @@
 {
   "cli": {
     "version": ">= 16.0.0",
-    "requireCommit": false
+    "requireCommit": false,
+    "appVersionSource": "local"
   },
   "build": {
     "development": {
@@ -30,6 +31,5 @@
         "buildConfiguration": "Release"
       }
     }
-  },
-
+  }
 }
